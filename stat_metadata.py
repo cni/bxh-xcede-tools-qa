@@ -60,7 +60,7 @@ def metadata_gen(config_file, qa_stats_file):
                 fdict = {}
                 fdict['name'] = f
                 fdict['classification'] = classification
-
+                fdict['modality'] = modality
                 # Get the QA info associated with this file
                 if qa_stats_file and os.path.isfile(qa_stats_file):
                     with open(qa_stats_file) as qa_f:
