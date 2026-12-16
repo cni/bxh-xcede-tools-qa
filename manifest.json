@@ -10,9 +10,9 @@
   "flywheel": {
     "suite": "BXH/XCEDE Tools"
   },
-  "version": "1.0.2_1.11.14",
+  "version": "1.0.3_1.11.14",
   "custom": {
-    "docker-image": "flywheel/bxh-xcede-tools-qa:1.0.2_1.11.14"
+    "docker-image": "flywheel/bxh-xcede-tools-qa:1.0.3_1.11.14"
   },
   "config": {
     "birn_phantom": {
